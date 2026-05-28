@@ -6,6 +6,9 @@ This project checks whether a website is using important HTTP security headers, 
 
 ---
 
+![n8n Workflow Overview](secheader_01.png)
+![n8n Workflow Overview](secheader_02.png)
+
 ## Project Overview
 
 The goal of this project is to create an automated website security headers monitor.
